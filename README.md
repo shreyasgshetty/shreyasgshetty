@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👨‍💻 About Me:
 🎓 Computer Science student <br><br>🧠 Exploring DSA, ML & Web Development<br><br>🔍 Curious mind, constant learner
 
 
