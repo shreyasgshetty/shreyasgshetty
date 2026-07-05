@@ -1,5 +1,5 @@
 # 👨‍💻 About Me:
-🎓 Computer Science student <br><br>🧠 Exploring DSA, ML & Web Development<br><br>🔍 Curious mind, constant learner
+🎓 Computer Science student <br><br>🧠 Exploring ML & Web Development<br><br>🔍 Curious mind, constant learner
 
 
 ## 🌐 Socials:
